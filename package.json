@@ -20,7 +20,7 @@
 		"start": "wp-scripts start --experimental-modules --blocks-manifest"
 	},
 	"devDependencies": {
-		"@wordpress/eslint-plugin": "^25.9.0",
+		"@wordpress/eslint-plugin": "^30.0.1",
 		"@wordpress/prettier-config": "^5.4.1",
 		"@wordpress/scripts": "^38.0.1",
 		"@wordpress/stylelint-config": "^28.0.1",
